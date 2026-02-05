@@ -3,7 +3,11 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
-const PORT = process.env.PORT || 4173;
+const server = http.createServer((req, res) => {
+  // tu lógica actual
+});
+
+const PORT = process.env.PORT || 3000;
 const DB_PATH = path.join(__dirname, 'db.json');
 const PUBLIC_DIR = __dirname;
 
@@ -219,6 +223,7 @@ const server = http.createServer(async (req, res) => {
 });
 
 ensureDb();
+
 server.listen(PORT, () => {
-  console.log(`Servidor iniciado en http://localhost:${PORT}`);
+  console.log("Servidor corriendo en puerto", PORT);
 });
