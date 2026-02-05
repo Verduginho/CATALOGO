@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "u-admin",
+      "username": "judith",
+      "password": "admin",
+      "role": "admin"
+    }
+  ],
+  "products": [
+    {
+      "id": "a61e31ed-ef54-4286-a63d-acd9cde6956b",
+      "category": "cakes",
+      "name": "Torta de Chocolate",
+      "description": "Bizcocho húmedo de cacao con ganache.",
+      "price": 22000,
+      "image": "data:image/svg+xml;utf8,%0A%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'640'%20height%3D'480'%20viewBox%3D'0%200%20640%20480'%3E%0A%20%20%3Cdefs%3E%3ClinearGradient%20id%3D'g'%20x1%3D'0'%20y1%3D'0'%20x2%3D'1'%20y2%3D'1'%3E%3Cstop%20offset%3D'0%25'%20stop-color%3D'%23f3e8ff'%2F%3E%3Cstop%20offset%3D'100%25'%20stop-color%3D'%23ddd6fe'%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D'640'%20height%3D'480'%20fill%3D'url(%23g)'%2F%3E%0A%20%20%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20fill%3D'%235b21b6'%20font-size%3D'40'%20font-family%3D'Arial'%3EProducto%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'50%25'%20y%3D'57%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20fill%3D'%237c3aed'%20font-size%3D'25'%20font-family%3D'Arial'%3ESin%20imagen%3C%2Ftext%3E%0A%3C%2Fsvg%3E%0A"
+    },
+    {
+      "id": "43502a9e-cfca-4c66-b1bd-56bd09291f14",
+      "category": "cakes",
+      "name": "Torta Tres Leches",
+      "description": "Suave, húmeda y cubierta con crema chantilly.",
+      "price": 20000,
+      "image": "data:image/svg+xml;utf8,%0A%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'640'%20height%3D'480'%20viewBox%3D'0%200%20640%20480'%3E%0A%20%20%3Cdefs%3E%3ClinearGradient%20id%3D'g'%20x1%3D'0'%20y1%3D'0'%20x2%3D'1'%20y2%3D'1'%3E%3Cstop%20offset%3D'0%25'%20stop-color%3D'%23f3e8ff'%2F%3E%3Cstop%20offset%3D'100%25'%20stop-color%3D'%23ddd6fe'%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D'640'%20height%3D'480'%20fill%3D'url(%23g)'%2F%3E%0A%20%20%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20fill%3D'%235b21b6'%20font-size%3D'40'%20font-family%3D'Arial'%3EProducto%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'50%25'%20y%3D'57%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20fill%3D'%237c3aed'%20font-size%3D'25'%20font-family%3D'Arial'%3ESin%20imagen%3C%2Ftext%3E%0A%3C%2Fsvg%3E%0A"
+    },
+    {
+      "id": "1f59d9c8-724e-4d52-938f-dd0a50bd9185",
+      "category": "accessories",
+      "name": "Topper Feliz Cumpleaños",
+      "description": "Topper dorado reutilizable.",
+      "price": 9000,
+      "image": "data:image/svg+xml;utf8,%0A%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'640'%20height%3D'480'%20viewBox%3D'0%200%20640%20480'%3E%0A%20%20%3Cdefs%3E%3ClinearGradient%20id%3D'g'%20x1%3D'0'%20y1%3D'0'%20x2%3D'1'%20y2%3D'1'%3E%3Cstop%20offset%3D'0%25'%20stop-color%3D'%23f3e8ff'%2F%3E%3Cstop%20offset%3D'100%25'%20stop-color%3D'%23ddd6fe'%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D'640'%20height%3D'480'%20fill%3D'url(%23g)'%2F%3E%0A%20%20%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20fill%3D'%235b21b6'%20font-size%3D'40'%20font-family%3D'Arial'%3EProducto%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'50%25'%20y%3D'57%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20fill%3D'%237c3aed'%20font-size%3D'25'%20font-family%3D'Arial'%3ESin%20imagen%3C%2Ftext%3E%0A%3C%2Fsvg%3E%0A"
+    },
+    {
+      "id": "16ee99fd-4557-47be-90db-cd17e3295931",
+      "category": "accessories",
+      "name": "Vela Numérica",
+      "description": "Vela decorativa de número para torta.",
+      "price": 4500,
+      "image": "data:image/svg+xml;utf8,%0A%3Csvg%20xmlns%3D'http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg'%20width%3D'640'%20height%3D'480'%20viewBox%3D'0%200%20640%20480'%3E%0A%20%20%3Cdefs%3E%3ClinearGradient%20id%3D'g'%20x1%3D'0'%20y1%3D'0'%20x2%3D'1'%20y2%3D'1'%3E%3Cstop%20offset%3D'0%25'%20stop-color%3D'%23f3e8ff'%2F%3E%3Cstop%20offset%3D'100%25'%20stop-color%3D'%23ddd6fe'%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%0A%20%20%3Crect%20width%3D'640'%20height%3D'480'%20fill%3D'url(%23g)'%2F%3E%0A%20%20%3Ctext%20x%3D'50%25'%20y%3D'46%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20fill%3D'%235b21b6'%20font-size%3D'40'%20font-family%3D'Arial'%3EProducto%3C%2Ftext%3E%0A%20%20%3Ctext%20x%3D'50%25'%20y%3D'57%25'%20dominant-baseline%3D'middle'%20text-anchor%3D'middle'%20fill%3D'%237c3aed'%20font-size%3D'25'%20font-family%3D'Arial'%3ESin%20imagen%3C%2Ftext%3E%0A%3C%2Fsvg%3E%0A"
+    }
+  ]
+}
