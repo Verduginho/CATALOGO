@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo de Productos</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>🛍️ Catálogo de Productos</h1>
+    <p>Explora nuestras categorías: tortas y velas & toppers.</p>
+    <nav class="top-nav">
+      <a class="nav-link active" href="index.html">Catálogo</a>
+      <a class="nav-link" href="admin.html">Panel administrador</a>
+    </nav>
+  </header>
+
+  <main class="single-layout catalog-page">
+    <section class="catalog-section">
+      <div class="section-title-row">
+        <h2>Tortas</h2>
+        <div class="catalog-header-actions">
+          <span id="cakesCount" class="pill"></span>
+          <button id="cakesPrev" type="button" class="catalog-arrow" hidden>←</button>
+          <button id="cakesNext" type="button" class="catalog-arrow" hidden>→</button>
+          <button id="cakesToggleAll" type="button" class="secondary small-btn" hidden>Mostrar todo</button>
+        </div>
+      </div>
+      <div id="cakesGrid" class="catalog-grid"></div>
+      <p id="emptyCakesMessage" class="empty-message" hidden>No hay tortas en el catálogo.</p>
+    </section>
+
+    <section class="catalog-section">
+      <div class="section-title-row">
+        <h2>Velas y toppers</h2>
+        <div class="catalog-header-actions">
+          <span id="accessoriesCount" class="pill"></span>
+          <button id="accessoriesPrev" type="button" class="catalog-arrow" hidden>←</button>
+          <button id="accessoriesNext" type="button" class="catalog-arrow" hidden>→</button>
+          <button id="accessoriesToggleAll" type="button" class="secondary small-btn" hidden>Mostrar todo</button>
+        </div>
+      </div>
+      <div id="accessoriesGrid" class="catalog-grid"></div>
+      <p id="emptyAccessoriesMessage" class="empty-message" hidden>No hay velas o toppers en el catálogo.</p>
+    </section>
+
+    <section class="catalog-section export-section">
+      <h2>Exportar catálogo</h2>
+      <p class="small-note">Descarga todo el catálogo en PDF con imágenes, precios y detalles.</p>
+      <button id="exportPdfButton" type="button">Exportar catálogo en PDF</button>
+    </section>
+
+  </main>
+
+  <template id="catalogCardTemplate">
+    <article class="cake-card">
+      <img class="cake-image" alt="Imagen de producto" />
+      <div class="card-header">
+        <h3 class="cake-name"></h3>
+        <p class="cake-price"></p>
+      </div>
+      <p class="category-chip"></p>
+      <p class="cake-description"></p>
+    </article>
+  </template>
+
+  <script src="https://cdn.jsdelivr.net/npm/jspdf@2.5.1/dist/jspdf.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

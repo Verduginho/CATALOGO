@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel Administrador - Catálogo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hero">
+    <h1>🛠️ Panel Administrador</h1>
+    <p>Administra el catálogo por categorías.</p>
+    <nav class="top-nav">
+      <a class="nav-link" href="index.html">Catálogo</a>
+      <a class="nav-link active" href="admin.html">Panel administrador</a>
+    </nav>
+  </header>
+
+  <main class="single-layout">
+    <section id="loginSection" class="admin-section login-section">
+      <h2>Ingreso administrador</h2>
+      <p class="small-note">Accede con tu usuario para administrar productos.</p>
+
+      <form id="loginForm" class="admin-form" novalidate>
+        <label for="loginUser">Usuario</label>
+        <input id="loginUser" name="user" type="text" placeholder="Usuario" required />
+
+        <label for="loginPassword">Contraseña</label>
+        <input id="loginPassword" name="password" type="password" placeholder="Contraseña" required />
+
+        <button type="submit">Ingresar</button>
+      </form>
+
+      <p id="loginError" class="error-message" hidden>Credenciales inválidas.</p>
+    </section>
+
+    <aside id="adminSection" class="admin-section" hidden>
+      <div class="admin-header-row">
+        <h2>Gestión de productos</h2>
+        <button id="logoutButton" type="button" class="secondary">Cerrar sesión</button>
+      </div>
+
+      <form id="cakeForm" class="admin-form" novalidate>
+        <input type="hidden" id="cakeId" />
+        <input type="hidden" id="cakeImageData" />
+
+        <label for="cakeCategory">Categoría</label>
+        <select id="cakeCategory" name="category" required>
+          <option value="cakes">Tortas</option>
+          <option value="accessories">Velas y toppers</option>
+        </select>
+
+        <label for="cakeName">Nombre del producto</label>
+        <input id="cakeName" name="name" type="text" placeholder="Ej: Torta Red Velvet" required />
+
+        <label for="cakeDescription">Descripción</label>
+        <textarea id="cakeDescription" name="description" rows="3" placeholder="Ej: Bizcocho rojo con crema de queso"></textarea>
+
+        <label for="cakePrice">Precio</label>
+        <input id="cakePrice" name="price" type="number" min="0" step="0.01" placeholder="Ej: 18500" required />
+
+        <label for="cakeImage">Imagen del producto</label>
+        <input id="cakeImage" name="image" type="file" accept="image/*" />
+        <div class="image-preview-wrapper">
+          <p class="small-note">Se redimensiona automáticamente al tamaño del catálogo.</p>
+          <img id="imagePreview" class="image-preview" alt="Previsualización de producto" hidden />
+        </div>
+
+        <div class="button-row">
+          <button id="submitButton" type="submit">Crear producto</button>
+          <button id="cancelEditButton" type="button" class="secondary" hidden>Cancelar edición</button>
+        </div>
+      </form>
+
+      <h3>Listado para administrar</h3>
+      <div id="adminList" class="admin-list"></div>
+      <p id="emptyAdminMessage" class="empty-message" hidden>No hay registros para administrar.</p>
+    </aside>
+  </main>
+
+  <template id="adminItemTemplate">
+    <article class="admin-item">
+      <img class="admin-thumb" alt="Miniatura de producto" />
+      <div class="admin-item-content">
+        <h4 class="admin-name"></h4>
+        <p class="admin-meta"></p>
+      </div>
+      <div class="admin-actions">
+        <button type="button" class="edit-btn">Editar</button>
+        <button type="button" class="danger delete-btn">Eliminar</button>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>
