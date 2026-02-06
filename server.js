@@ -4,8 +4,35 @@ const path = require('path');
 const crypto = require('crypto');
 
 const server = http.createServer((req, res) => {
-  // tu lógica actual
+  let filePath = req.url === "/" ? "/index.html" : req.url;
+
+  // Evitar rutas raras
+  filePath = decodeURIComponent(filePath);
+
+  const ext = path.extname(filePath);
+  const contentType = MIME_TYPES[ext] || "application/octet-stream";
+
+  const fullPath = path.join(PUBLIC_DIR, filePath);
+
+  fs.readFile(fullPath, (err, content) => {
+    if (err) {
+      // Si el archivo no existe
+      if (err.code === "ENOENT") {
+        fs.readFile(path.join(PUBLIC_DIR, "index.html"), (err2, data) => {
+          res.writeHead(404, { "Content-Type": "text/html" });
+          res.end(data || "<h1>404 - Not Found</h1>");
+        });
+      } else {
+        res.writeHead(500);
+        res.end("Error interno del servidor");
+      }
+    } else {
+      res.writeHead(200, { "Content-Type": contentType });
+      res.end(content);
+    }
+  });
 });
+
 
 const PORT = process.env.PORT || 3000;
 const DB_PATH = path.join(__dirname, 'db.json');
